@@ -67,3 +67,15 @@ switch (cliente)
         break;
 }
 
+if (tienecupon == "s")
+{
+    string primeraletra = Console.ReadLine();
+    int ultimonumero = int.Parse(Console.ReadLine());
+    if (primeraletra == u)
+    {
+        if (ultimonumero == 0 || ultimonumero == 2 || ultimonumero == 4 || ultimonumero = 6 || ultimonumero = 8)
+        {
+            descuentocupon = 0.05;
+        }
+    }
+}
