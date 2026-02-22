@@ -92,3 +92,6 @@ if (reportefraude > 1)
         recargo = montobase * 0.15;
     }
 }
+
+double montodescuento = (montobase * porcentajedescuento) + descuentocupon;
+double  montofinal = montobase - montodescuento + recargo;
