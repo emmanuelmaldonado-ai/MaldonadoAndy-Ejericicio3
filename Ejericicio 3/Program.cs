@@ -18,10 +18,7 @@ if (tienecupon == "s")
 }
 
 Console.WriteLine("Reporte antifraude: 1 Ninguno, 2 Cupón inválido repetido, 3 Pagos rechazados multiples");
-int ninguno = int.Parse(Console.ReadLine());
-int cuponinvalido = int.Parse(Console.ReadLine());
-int rehcazopago = int.Parse(Console.ReadLine());
-
+int reportefraude = int.Parse(Console.ReadLine());
 double porcentajedescuento = 0;
 double recargo = 0;
 double descuentocupon = 0;
@@ -71,11 +68,27 @@ if (tienecupon == "s")
 {
     string primeraletra = Console.ReadLine();
     int ultimonumero = int.Parse(Console.ReadLine());
-    if (primeraletra == u)
+    if (primeraletra == "u")
     {
-        if (ultimonumero == 0 || ultimonumero == 2 || ultimonumero == 4 || ultimonumero = 6 || ultimonumero = 8)
+        if (ultimonumero == 0 || ultimonumero == 2 || ultimonumero == 4 || ultimonumero == 6 || ultimonumero == 8)
         {
             descuentocupon = 0.05;
         }
+    }
+}
+
+if (reportefraude > 1)
+{
+    if (reportefraude == 2)
+    {
+        porcentajedescuento = 0;
+        descuentocupon = 0;
+        recargo = montobase * 0.05;
+    }
+    if (reportefraude == 3)
+    {
+        porcentajedescuento = 0;
+        descuentocupon = 0;
+        recargo = montobase * 0.15;
     }
 }
