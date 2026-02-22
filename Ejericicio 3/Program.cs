@@ -2,16 +2,11 @@
 
 Console.WriteLine("Calculo total de una factura");
 Console.WriteLine("Tipo de cliente: 1 Estudiante, 2 Docente, 3 Administrativo, 4 Externo");
-int estudiante = int.Parse(Console.ReadLine());
-int docente = int.Parse(Console.ReadLine());
-int admin = int.Parse(Console.ReadLine());
-int externo = int.Parse(Console.ReadLine());
+int cliente = int.Parse(Console.ReadLine());
 Console.WriteLine("Monto base");
 double montobase = double.Parse(Console.ReadLine());
 Console.WriteLine("Método de pago: 1 Efectivo, 2 tarjeta, 3 Transferencia");
-double efectivo = double.Parse(Console.ReadLine());
-double tarjeta = double.Parse(Console.ReadLine());
-double transferencia = double.Parse(Console.ReadLine());
+int mododdepago = int.Parse(Console.ReadLine());
 Console.WriteLine("Tiene cupón (s/n)");
 string tienecupon = Console.ReadLine();
 
@@ -27,7 +22,48 @@ int ninguno = int.Parse(Console.ReadLine());
 int cuponinvalido = int.Parse(Console.ReadLine());
 int rehcazopago = int.Parse(Console.ReadLine());
 
-double descuento = 0;
+double porcentajedescuento = 0;
 double recargo = 0;
 double descuentocupon = 0;
+
+switch (cliente)
+{
+    case 1:
+        if (mododdepago == 1)
+        {
+            porcentajedescuento = 0.10;
+        }
+        else if (mododdepago == 2)
+        {
+            porcentajedescuento = 0.07;
+        }
+        break;
+    case 2:
+        if (mododdepago == 1)
+        {
+            porcentajedescuento = 0.05;
+        }
+        else if (mododdepago == 3)
+        {
+            porcentajedescuento = 0.08;
+        }
+        break;
+    case 3:
+        porcentajedescuento = 0.03;
+        break;
+    case 4:
+        if (mododdepago == 1)
+        {
+            porcentajedescuento = 0.06;
+        }
+        else if(mododdepago == 2)
+        {
+            porcentajedescuento = 0.04;
+        }
+        else if (mododdepago == 3)
+        {
+            porcentajedescuento = 0.02;
+        }
+        break;
+}
 
